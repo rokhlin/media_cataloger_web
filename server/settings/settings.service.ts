@@ -53,7 +53,7 @@ export class SettingsService {
     const analysisWorkers = saved.AI_ANALYSIS_MAX_WORKERS ? Number(saved.AI_ANALYSIS_MAX_WORKERS) : (analysisProvider === 'gemini' ? Number(saved.GEMINI_MAX_WORKERS || 3) : Number(saved.LOCAL_MAX_WORKERS || 2));
 
     const editingProvider = saved.AI_EDITING_PROVIDER || process.env.AI_EDITING_PROVIDER || 'gemini';
-    const editingModel = saved.AI_EDITING_MODEL || process.env.AI_EDITING_MODEL || (editingProvider === 'gemini' ? 'gemini-nano-banana' : 'janus-pro-7b');
+    const editingModel = saved.AI_EDITING_MODEL || process.env.AI_EDITING_MODEL || (editingProvider === 'gemini' ? 'gemini-3.1-flash-image' : 'janus-pro-7b');
     const editingFallback = saved.AI_EDITING_FALLBACK_ENABLED !== undefined ? Boolean(saved.AI_EDITING_FALLBACK_ENABLED) : true;
     const editingStyleStrength = saved.AI_EDITING_STYLE_STRENGTH !== undefined ? Number(saved.AI_EDITING_STYLE_STRENGTH) : 0.40;
     const editingPreserveFaces = saved.AI_EDITING_PRESERVE_FACES !== undefined ? Boolean(saved.AI_EDITING_PRESERVE_FACES) : true;

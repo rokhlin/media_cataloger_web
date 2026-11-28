@@ -903,10 +903,11 @@ export default function SystemSettings({
                       onChange={(e) => handleInputChange('gemini_model', e.target.value)}
                     >
                       <option value="gemini-3.8-flash">gemini-3.8-flash (Fast & Recommended)</option>
-                      <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Balanced)</option>
+                      <option value="gemini-4-hydrogen">gemini-4-hydrogen (Gemini 4 Frontier · Fast)</option>
+                      <option value="gemini-4-neon">gemini-4-neon (Gemini 4 Frontier · Balanced)</option>
+                      <option value="gemini-4-carbon">gemini-4-carbon (Gemini 4 Flagship · Max Reasoning)</option>
+                      <option value="gemini-4-argon">gemini-4-argon (Gemini 4 · Efficient Enterprise)</option>
                       <option value="gemini-3.1-pro-preview">gemini-3.1-pro-preview (High Reasoning)</option>
-                      <option value="gemini-3.8-flash">gemini-3.8-flash (Legacy Fast)</option>
-                      <option value="gemini-3.1-pro-preview">gemini-3.1-pro-preview (Legacy Precision)</option>
                     </select>
                   </div>
 

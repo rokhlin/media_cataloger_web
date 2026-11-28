@@ -96,7 +96,7 @@ export const UserSettingsScreen: React.FC = () => {
 
   // Block 2: Image Editing Suite & Stylization
   const [editingProvider, setEditingProvider] = useState<'gemini' | 'local'>('gemini');
-  const [editingModel, setEditingModel] = useState<string>('gemini-nano-banana');
+  const [editingModel, setEditingModel] = useState<string>('gemini-3.1-flash-image');
   const [editingFallbackEnabled, setEditingFallbackEnabled] = useState(true);
   const [editingStyleStrength, setEditingStyleStrength] = useState<number>(0.40);
   const [editingPreserveFaces, setEditingPreserveFaces] = useState(true);
@@ -1141,6 +1141,10 @@ export const UserSettingsScreen: React.FC = () => {
                     className="w-full px-3 py-2 bg-muted/40 border border-border/70 rounded-xl text-xs outline-none focus:border-primary"
                   >
                     <option value="gemini-3.8-flash">gemini-3.8-flash (Быстрая, мультимодальная, рекомендуется)</option>
+                    <option value="gemini-4-hydrogen">gemini-4-hydrogen (Gemini 4 Frontier · Быстрая мультимодальная)</option>
+                    <option value="gemini-4-neon">gemini-4-neon (Gemini 4 Frontier · Сбалансированный глубокий анализ)</option>
+                    <option value="gemini-4-carbon">gemini-4-carbon (Gemini 4 Flagship · Максимальная точность)</option>
+                    <option value="gemini-4-argon">gemini-4-argon (Gemini 4 · Эффективный мультимодальный)</option>
                     <option value="gemini-3.1-pro-preview">gemini-3.1-pro-preview (Глубокий визуальный анализ)</option>
                   </select>
                 </>
@@ -1438,7 +1442,7 @@ export const UserSettingsScreen: React.FC = () => {
                   <span>Google Gemini (Облачная стилизация)</span>
                 </div>
                 <p className="text-[10px] text-muted-foreground mt-1">
-                  gemini-nano-banana / gemini-3.8-flash с сохранением геометрии лиц.
+                  gemini-3.1-flash-image (Nano Banana 2) / gemini-3-pro-image с сохранением геометрии лиц.
                 </p>
               </div>
 
@@ -1472,9 +1476,10 @@ export const UserSettingsScreen: React.FC = () => {
                     onChange={(e) => setEditingModel(e.target.value)}
                     className="w-full px-3 py-2 bg-muted/40 border border-border/70 rounded-xl text-xs outline-none focus:border-primary"
                   >
-                    <option value="gemini-nano-banana">gemini-nano-banana (Оптимизирована для фильтров и фотостилей)</option>
+                    <option value="gemini-3.1-flash-image">gemini-3.1-flash-image (Nano Banana 2 · Рекомендуется для фильтров и фотостилей)</option>
+                    <option value="gemini-3.1-flash-lite-image">gemini-3.1-flash-lite-image (Nano Banana 2 Lite · Ультрабыстрая стилизация)</option>
+                    <option value="gemini-3-pro-image">gemini-3-pro-image (Nano Banana Pro · Максимальное качество)</option>
                     <option value="gemini-3.8-flash">gemini-3.8-flash (Мультимодальная фотогенерация)</option>
-                    <option value="gemini-3.1-pro-preview">gemini-3.1-pro-preview (Максимальное качество)</option>
                   </select>
                 ) : (
                   <>

@@ -54,10 +54,11 @@ export default function AdminGeminiTab() {
   // Preset models
   const KNOWN_MODELS = [
     { id: 'gemini-3.8-flash', label: 'gemini-3.8-flash (Recommended · SOTA Vision & Tagging)' },
-    { id: 'gemini-3.5-flash-lite', label: 'gemini-3.5-flash-lite (Fast & Efficient Multimodal)' },
+    { id: 'gemini-4-hydrogen', label: 'gemini-4-hydrogen (Gemini 4 Frontier · Fast Multimodal)' },
+    { id: 'gemini-4-neon', label: 'gemini-4-neon (Gemini 4 Frontier · Balanced Deep Reasoning)' },
+    { id: 'gemini-4-carbon', label: 'gemini-4-carbon (Gemini 4 Flagship · Maximum Reasoning)' },
+    { id: 'gemini-4-argon', label: 'gemini-4-argon (Gemini 4 · Efficient Enterprise Multimodal)' },
     { id: 'gemini-3.1-pro-preview', label: 'gemini-3.1-pro-preview (High Reasoning & Detailed Analysis)' },
-    { id: 'gemini-3.8-flash', label: 'gemini-3.8-flash (Legacy Fast)' },
-    { id: 'gemini-3.1-pro-preview', label: 'gemini-3.1-pro-preview (Legacy Precision)' },
     { id: 'custom', label: 'Custom Model Name...' },
   ];
 

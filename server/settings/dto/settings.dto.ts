@@ -107,7 +107,7 @@ export class SettingsUpdateRequestDto {
   @IsString()
   ai_editing_provider?: string;
 
-  @ApiPropertyOptional({ description: 'AI Image Editing Model', example: 'gemini-nano-banana' })
+  @ApiPropertyOptional({ description: 'AI Image Editing Model', example: 'gemini-3.1-flash-image' })
   @IsOptional()
   @IsString()
   ai_editing_model?: string;
